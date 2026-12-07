@@ -55,10 +55,10 @@ def proxy_m3u8(stream_id):
   base_ip = resolve_base_ip(stream_id)
 
   # Çalışan kaynak sunucu
-  source_url = "http://me.mdmfista.com/play/live.php"
+  source_url = "http://185.102.171.235/play/live.php"
   headers = {
       **DEFAULT_HEADERS,
-      "Referer": "http://me.mdmfista.com/",
+      "Referer": "http://185.102.171.235/",
   }
   params = {
       "mac": MAC_ADDRESS,
