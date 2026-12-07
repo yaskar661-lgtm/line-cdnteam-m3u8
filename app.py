@@ -13,7 +13,7 @@ CORS(app)
 base_ip_cache = TTLCache(maxsize=1000, ttl=120)
 
 # Sabit MAC adresimiz
-MAC_ADDRESS = "00:1A:79:1F:8F:0C"
+MAC_ADDRESS = "00%3A1B%3A79%3A3F%3A33%3AA0"
 
 DEFAULT_HEADERS = {
     "User-Agent": (
@@ -29,8 +29,8 @@ def resolve_base_ip(stream_id):
   if stream_id in base_ip_cache:
     return base_ip_cache[stream_id]
 
-  probe_url = "http://me.mdmfista.com/play/live.php"
-  headers = {**DEFAULT_HEADERS, "Referer": "http://me.mdmfista.com/"}
+  probe_url = "http://185.102.171.235/play/live.php"
+  headers = {**DEFAULT_HEADERS, "Referer": "http://185.102.171.235/"}
   params = {"mac": MAC_ADDRESS, "stream": stream_id, "extension": "m3u8"}
 
   try:
